@@ -81,55 +81,12 @@
 
                 <li class="nav-item dropdown">
 
-                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                    <a class="nav-link" href="#services">
 
                         Services
 
                     </a>
 
-
-                    <ul class="dropdown-menu">
-
-                        <li>
-
-                            <a class="dropdown-item" href="#services">
-
-                                Business Strategy
-
-                            </a>
-
-                        </li>
-
-
-                        <li>
-
-                            <a class="dropdown-item" href="#services">
-
-                                Financial Consulting
-
-                            </a>
-
-                        </li>
-
-
-                        <li>
-
-                            <hr class="dropdown-divider">
-
-                        </li>
-
-
-                        <li>
-
-                            <a class="dropdown-item" href="#services">
-
-                                Digital Transformation
-
-                            </a>
-
-                        </li>
-
-                    </ul>
 
                 </li>
 
@@ -747,7 +704,7 @@
 
                 <div class="job-icon">
 
-                    <i class="fa-solid fa-chart-line"></i>
+                    <i class="fa-solid fa-users"></i>
 
                 </div>
 
@@ -784,7 +741,7 @@
                 </div>
 
 
-                <a href="#contact" class="job-apply">
+                <a href="#" class="job-apply career-apply">
 
                     Apply Now
 
@@ -802,7 +759,7 @@
 
                 <div class="job-icon">
 
-                    <i class="fa-solid fa-coins"></i>
+                    <i class="fa-solid fa-handshake"></i>
 
                 </div>
 
@@ -839,7 +796,7 @@
                 </div>
 
 
-                <a href="#contact" class="job-apply">
+               <a href="#" class="job-apply career-apply">
 
                     Apply Now
 
@@ -857,7 +814,7 @@
 
                 <div class="job-icon">
 
-                    <i class="fa-solid fa-laptop-code"></i>
+                    <i class="fa-solid fa-list-check"></i>
 
                 </div>
 
@@ -894,7 +851,7 @@
                 </div>
 
 
-                <a href="#contact" class="job-apply">
+               <a href="#" class="job-apply career-apply">
 
                     Apply Now
 
@@ -911,6 +868,111 @@
 
 </section>
 
+<!-- CLIENT REVIEWS -->
+<section id="reviews">
+    <div class="container">
+
+        <div class="section-heading text-center">
+            <h2>What Our Clients Say</h2>
+            <p>
+                Trusted by businesses that value clarity, strategy and meaningful results.
+            </p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+
+            <!-- Review 1 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="review-card">
+
+                    <div class="quote-icon">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+
+                    <p class="review-text">
+                        “Insight Consulting helped us turn a complex business
+                        challenge into a clear and actionable strategy.”
+                    </p>
+
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <div class="review-client">
+                        <h4>Ananya Sharma</h4>
+                        <span>Founder, Asteria Foods</span>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- Review 2 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="review-card">
+
+                    <div class="quote-icon">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+
+                    <p class="review-text">
+                        “Their financial guidance gave our team greater
+                        confidence in our decisions and long-term planning.”
+                    </p>
+
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <div class="review-client">
+                        <h4>Rahul Mehta</h4>
+                        <span>Director, Meridian Group</span>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- Review 3 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="review-card">
+
+                    <div class="quote-icon">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+
+                    <p class="review-text">
+                        “The team understood our goals, simplified the
+                        transformation process and delivered real value.”
+                    </p>
+
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <div class="review-client">
+                        <h4>Neha Kapoor</h4>
+                        <span>CEO, Nova Systems</span>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
 
 
 <!-- =========================
@@ -1045,7 +1107,7 @@
                 </p>
 
 
-                <form>
+                <form id="consultationForm">
 
 
                     <div class="form-row">
@@ -1403,6 +1465,97 @@
     </div>
 
 </footer>
+
+<!-- =========================
+     CONSULTATION SUCCESS POPUP
+========================= -->
+
+<div class="consultation-overlay" id="consultationOverlay">
+
+    <div class="consultation-popup">
+
+        <button class="consultation-close" id="consultationClose">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="success-icon">
+            <i class="fa-solid fa-check"></i>
+        </div>
+
+        <h3>
+            Request Received
+        </h3>
+
+        <p>
+            Thank you for reaching out to Insight Consulting.
+        </p>
+
+        <p class="success-message">
+            Our team will contact you within
+            <strong>24 hours.</strong>
+        </p>
+
+        <button class="btn gold-btn" id="consultationDone">
+            Done
+        </button>
+
+    </div>
+
+</div>
+
+<!-- =========================
+     CAREER APPLICATION POPUP
+========================= -->
+
+<div class="career-overlay" id="careerOverlay">
+
+    <div class="career-popup">
+
+        <button class="career-close" id="careerClose">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="career-popup-icon">
+            <i class="fa-solid fa-envelope"></i>
+        </div>
+
+        <span class="career-label">
+            CAREER OPPORTUNITY
+        </span>
+
+        <h3 id="careerPopupTitle">
+            Interested in Joining Us?
+        </h3>
+
+        <p>
+            Send your resume or CV to our team and
+            we'll review your application.
+        </p>
+
+        <a href="mailto:hello@insight.com"
+           class="career-email">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            hello@insight.com
+
+        </a>
+
+        <p class="career-popup-note">
+            Please mention the position you're applying
+            for in the subject line.
+        </p>
+
+        <button class="btn gold-btn"
+                id="careerDone">
+
+            Done
+
+        </button>
+
+    </div>
+
+</div>
 
 
 

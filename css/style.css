@@ -608,7 +608,6 @@ section {
 .career-banner {
 
     position: relative;
-
     background:
         linear-gradient(
             120deg,
@@ -617,19 +616,12 @@ section {
         );
 
     color: white;
-
     padding: 55px 60px;
-
     border-radius: 6px;
-
     display: flex;
-
     justify-content: space-between;
-
     align-items: center;
-
     overflow: hidden;
-
     margin-bottom: 70px;
 }
 
@@ -637,27 +629,19 @@ section {
 /* Decorative gold line */
 
 .career-banner::before {
-
     content: "";
-
     position: absolute;
-
     left: 0;
     top: 0;
-
     width: 5px;
     height: 100%;
-
     background: #d4a853;
 }
 
 
 .career-content {
-
     max-width: 700px;
-
     position: relative;
-
     z-index: 2;
 }
 
@@ -665,51 +649,36 @@ section {
 .career-label {
 
     color: #d4a853;
-
     font-size: 12px;
-
     font-weight: bold;
-
     letter-spacing: 2px;
-
     display: inline-block;
-
     margin-bottom: 10px;
 }
 
 
 .career-content h3 {
-
     font-size: 38px;
-
     margin-bottom: 15px;
-
     font-weight: bold;
 }
 
 
 .career-content p {
-
     color: #c6d0d9;
-
     line-height: 1.8;
-
     max-width: 650px;
-
     margin-bottom: 25px;
 }
 
 
 .career-content .gold-btn i {
-
     margin-left: 8px;
-
     transition: 0.3s;
 }
 
 
 .career-content .gold-btn:hover i {
-
     transform: translateX(5px);
 }
 
@@ -719,29 +688,20 @@ section {
 .career-icon {
 
     position: relative;
-
     z-index: 2;
-
     width: 150px;
     height: 150px;
-
     border: 1px solid
         rgba(212,168,83,0.45);
-
     border-radius: 50%;
-
     display: flex;
-
     align-items: center;
-
     justify-content: center;
 }
 
 
 .career-icon i {
-
     font-size: 65px;
-
     color: #d4a853;
 }
 
@@ -749,19 +709,14 @@ section {
 /* Decorative circle */
 
 .career-banner::after {
-
     content: "";
-
     position: absolute;
-
     width: 300px;
     height: 300px;
-
     border: 1px solid
         rgba(212,168,83,0.12);
 
     border-radius: 50%;
-
     right: -100px;
     top: -100px;
 }
@@ -773,45 +728,31 @@ section {
 ========================= */
 
 .career-openings {
-
     max-width: 1100px;
-
     margin: auto;
 }
 
 
 .openings-heading {
-
     display: flex;
-
     justify-content: space-between;
-
     align-items: end;
-
     margin-bottom: 30px;
-
     gap: 30px;
 }
 
 
 .openings-heading h3 {
-
     color: #0b1f33;
-
     font-size: 30px;
-
     margin: 5px 0 0;
 }
 
 
 .openings-heading > p {
-
     color: #777;
-
     max-width: 350px;
-
     margin: 0;
-
     line-height: 1.6;
 }
 
@@ -821,24 +762,15 @@ section {
 .job-card {
 
     background: white;
-
     border: 1px solid #e6e9ec;
-
     padding: 28px;
-
     display: grid;
-
     grid-template-columns:
         65px 1fr auto;
-
     gap: 25px;
-
     align-items: center;
-
     margin-bottom: 18px;
-
     border-radius: 5px;
-
     transition:
         transform 0.3s ease,
         box-shadow 0.3s ease,
@@ -847,11 +779,8 @@ section {
 
 
 .job-card:hover {
-
     transform: translateY(-4px);
-
     border-color: #d4a853;
-
     box-shadow:
         0 10px 30px rgba(0,0,0,0.08);
 }
@@ -863,19 +792,12 @@ section {
 
     width: 58px;
     height: 58px;
-
     border-radius: 50%;
-
     background: #f7f8fa;
-
     color: #d4a853;
-
     display: flex;
-
     align-items: center;
-
     justify-content: center;
-
     font-size: 22px;
 }
 
@@ -883,9 +805,7 @@ section {
 .job-info h4 {
 
     color: #0b1f33;
-
     font-size: 19px;
-
     margin-bottom: 8px;
 }
 
@@ -893,13 +813,9 @@ section {
 .job-info p {
 
     color: #666;
-
     font-size: 14px;
-
     line-height: 1.6;
-
     margin-bottom: 12px;
-
     max-width: 650px;
 }
 
@@ -909,9 +825,7 @@ section {
 .job-meta {
 
     display: flex;
-
     flex-wrap: wrap;
-
     gap: 18px;
 }
 
@@ -919,7 +833,6 @@ section {
 .job-meta span {
 
     color: #7a838b;
-
     font-size: 13px;
 }
 
@@ -927,7 +840,6 @@ section {
 .job-meta i {
 
     color: #d4a853;
-
     margin-right: 5px;
 }
 
@@ -937,13 +849,9 @@ section {
 .job-apply {
 
     color: #0b1f33;
-
     font-weight: bold;
-
     text-decoration: none;
-
     white-space: nowrap;
-
     transition: 0.3s;
 }
 
@@ -951,19 +859,16 @@ section {
 .job-apply i {
 
     margin-left: 6px;
-
     transition: 0.3s;
 }
 
 
 .job-apply:hover {
-
     color: #d4a853;
 }
 
 
 .job-apply:hover i {
-
     transform: translateX(5px);
 }
 
@@ -1037,7 +942,6 @@ section {
     .openings-heading {
 
         flex-direction: column;
-
         align-items: flex-start;
 
     }
@@ -1046,7 +950,6 @@ section {
     .job-card {
 
         grid-template-columns: 1fr;
-
         gap: 15px;
 
     }
@@ -1058,6 +961,149 @@ section {
 
     }
 
+}
+
+/* =========================
+/* ================================
+   CLIENT REVIEWS
+================================ */
+
+#reviews {
+    padding: 100px 0;
+    background: #f7f8fa;
+}
+
+/* Section heading */
+#reviews .section-heading {
+    margin-bottom: 55px;
+}
+
+#reviews .section-heading h2 {
+    color: #0b1f33;
+    font-weight: 700;
+    position: relative;
+    display: inline-block;
+}
+#reviews .section-heading h2::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 3px;
+    margin: 12px auto 0;
+    background: #d4a853;
+    border-radius: 10px;
+}
+#reviews .section-heading p {
+    color: #6c757d;
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 15px;
+}
+
+
+/* Review Card */
+.review-card {
+    position: relative;
+    height: 100%;
+    padding: 38px 35px;
+    background: #ffffff;
+    border: 1px solid rgba(11, 31, 51, 0.08);
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(11, 31, 51, 0.06);
+
+    transition: all 0.3s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 40px rgba(11, 31, 51, 0.11);
+}
+
+
+/* Quote */
+.quote-icon {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 25px;
+
+    border-radius: 50%;
+    background: rgba(212, 168, 83, 0.12);
+    color: #d4a853;
+
+    font-size: 18px;
+}
+
+
+/* Review text */
+.review-text {
+    color: #394554;
+    font-size: 16px;
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+
+    min-height: 115px;
+}
+
+
+/* Stars */
+.review-stars {
+    margin-bottom: 25px;
+}
+
+.review-stars i {
+    color: #d4a853;
+    font-size: 13px;
+    margin-right: 3px;
+}
+
+
+/* Client */
+.review-client {
+    padding-top: 20px;
+    border-top: 1px solid rgba(11, 31, 51, 0.08);
+}
+
+.review-client h4 {
+    margin: 0 0 5px;
+
+    color: #0b1f33;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.review-client span {
+    color: #7a8490;
+    font-size: 13px;
+}
+
+
+/* ================================
+   REVIEWS RESPONSIVE
+================================ */
+
+@media (max-width: 767px) {
+
+    #reviews {
+        padding: 75px 0;
+    }
+
+    #reviews .section-heading {
+        margin-bottom: 40px;
+    }
+
+    .review-card {
+        padding: 32px 28px;
+    }
+
+    .review-text {
+        min-height: auto;
+    }
 }
 
 
@@ -1566,7 +1612,6 @@ footer {
     .footer-top {
 
         grid-template-columns: 1fr;
-
         gap: 35px;
 
     }
@@ -1575,7 +1620,6 @@ footer {
     .footer-bottom {
 
         flex-direction: column;
-
         text-align: center;
 
     }
@@ -1611,6 +1655,395 @@ footer {
 
     .team-card {
         margin-bottom: 10px;
+    }
+
+}
+/* =========================
+   CONSULTATION SUCCESS POPUP
+========================= */
+
+.consultation-overlay {
+
+    position: fixed;
+    inset: 0;
+    background: rgba(11, 31, 51, 0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 3000;
+    opacity: 0;
+    visibility: hidden;
+    transition:
+        opacity 0.3s ease,
+        visibility 0.3s ease;
+
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+}
+
+
+.consultation-overlay.active {
+
+    opacity: 1;
+    visibility: visible;
+
+}
+
+
+/* POPUP */
+
+.consultation-popup {
+
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    background: white;
+    padding: 45px 40px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.2);
+
+    transform: translateY(20px) scale(0.95);
+
+    transition:
+        transform 0.35s ease;
+
+}
+
+
+.consultation-overlay.active
+.consultation-popup {
+
+    transform: translateY(0) scale(1);
+
+}
+
+
+/* CLOSE BUTTON */
+
+.consultation-close {
+
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: #f3f5f7;
+    color: #0b1f33;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+
+
+.consultation-close:hover {
+
+    background: #0b1f33;
+    color: white;
+
+}
+
+
+/* SUCCESS ICON */
+
+.success-icon {
+
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(212, 168, 83, 0.15);
+    border: 2px solid #d4a853;
+    color: #d4a853;
+    font-size: 30px;
+
+}
+
+
+/* HEADING */
+
+.consultation-popup h3 {
+
+    color: #0b1f33;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 15px;
+
+}
+
+
+/* TEXT */
+
+.consultation-popup p {
+
+    color: #66717d;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 8px;
+
+}
+
+
+.consultation-popup .success-message {
+
+    margin-bottom: 25px;
+
+}
+
+
+.consultation-popup .success-message strong {
+
+    color: #0b1f33;
+
+}
+
+
+/* DONE BUTTON */
+
+.consultation-popup .gold-btn {
+
+    min-width: 120px;
+
+}
+
+
+/* MOBILE */
+
+@media(max-width: 576px) {
+
+    .consultation-popup {
+
+        padding: 40px 25px;
+
+    }
+
+    .consultation-popup h3 {
+
+        font-size: 24px;
+
+    }
+
+}
+/* =========================
+   CAREER APPLICATION POPUP
+========================= */
+
+.career-overlay {
+
+    position: fixed;
+    inset: 0;
+
+    background: rgba(11, 31, 51, 0.65);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    z-index: 3000;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition:
+        opacity 0.3s ease,
+        visibility 0.3s ease;
+
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+}
+
+
+.career-overlay.active {
+
+    opacity: 1;
+    visibility: visible;
+
+}
+
+
+/* POPUP */
+
+.career-popup {
+
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    background: white;
+    padding: 45px 40px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.2);
+
+    transform: translateY(20px) scale(0.95);
+
+    transition:
+        transform 0.35s ease;
+
+}
+
+
+.career-overlay.active
+.career-popup {
+
+    transform: translateY(0) scale(1);
+
+}
+
+
+/* CLOSE BUTTON */
+
+.career-close {
+
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: #f3f5f7;
+    color: #0b1f33;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+
+
+.career-close:hover {
+
+    background: #0b1f33;
+    color: white;
+
+}
+
+
+/* ICON */
+
+.career-popup-icon {
+
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 22px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(212, 168, 83, 0.15);
+    border: 2px solid #d4a853;
+    color: #d4a853;
+    font-size: 27px;
+
+}
+
+
+/* LABEL */
+
+.career-popup .career-label {
+
+    margin-bottom: 8px;
+
+}
+
+
+/* HEADING */
+
+.career-popup h3 {
+
+    color: #0b1f33;
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 15px;
+
+}
+
+
+/* DESCRIPTION */
+
+.career-popup > p {
+
+    color: #66717d;
+    font-size: 15px;
+    line-height: 1.7;
+
+}
+
+
+/* EMAIL */
+
+.career-email {
+
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin: 12px 0 8px;
+    color: #0b1f33;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+
+}
+
+
+.career-email i {
+
+    color: #d4a853;
+
+}
+
+
+.career-email:hover {
+
+    color: #d4a853;
+
+}
+
+
+/* NOTE */
+
+.career-popup-note {
+
+    font-size: 13px !important;
+    color: #888 !important;
+    margin-bottom: 25px;
+
+}
+
+
+/* MOBILE */
+
+@media(max-width: 576px) {
+
+    .career-popup {
+
+        padding: 40px 25px;
+
+    }
+
+
+    .career-popup h3 {
+
+        font-size: 24px;
+
+    }
+
+
+    .career-email {
+
+        font-size: 16px;
+
     }
 
 }

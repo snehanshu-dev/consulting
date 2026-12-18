@@ -328,3 +328,205 @@ document.addEventListener("DOMContentLoaded", function () {
     );
 
 });
+    // =================================================
+    // CONSULTATION FORM SUCCESS POPUP
+    // =================================================
+
+    const consultationForm =
+        document.getElementById("consultationForm");
+
+    const consultationOverlay =
+        document.getElementById("consultationOverlay");
+
+    const consultationClose =
+        document.getElementById("consultationClose");
+
+    const consultationDone =
+        document.getElementById("consultationDone");
+
+
+    // FORM SUBMISSION
+
+    consultationForm.addEventListener("submit", function (event) {
+
+        // Prevent page refresh
+        event.preventDefault();
+
+        // Show popup
+        consultationOverlay.classList.add("active");
+
+        // Prevent background scrolling
+        document.body.style.overflow = "hidden";
+
+    });
+
+
+    // CLOSE POPUP
+
+    function closeConsultationPopup() {
+
+        consultationOverlay.classList.remove("active");
+
+        document.body.style.overflow = "";
+
+        // Clear the form
+        consultationForm.reset();
+
+    }
+
+
+    // Close button
+
+    consultationClose.addEventListener(
+        "click",
+        closeConsultationPopup
+    );
+
+
+    // Done button
+
+    consultationDone.addEventListener(
+        "click",
+        closeConsultationPopup
+    );
+
+
+    // Click outside popup
+
+    consultationOverlay.addEventListener(
+        "click",
+        function (event) {
+
+            if (event.target === consultationOverlay) {
+
+                closeConsultationPopup();
+
+            }
+
+        }
+    );
+
+
+    // Escape key
+
+    document.addEventListener(
+        "keydown",
+        function (event) {
+
+            if (
+                event.key === "Escape" &&
+                consultationOverlay.classList.contains("active")
+            ) {
+
+                closeConsultationPopup();
+
+            }
+
+        }
+    );
+
+        // =================================================
+    // CAREER APPLICATION POPUP
+    // =================================================
+
+    const careerOverlay =
+        document.getElementById("careerOverlay");
+
+    const careerClose =
+        document.getElementById("careerClose");
+
+    const careerDone =
+        document.getElementById("careerDone");
+
+    const careerPopupTitle =
+        document.getElementById("careerPopupTitle");
+
+    const careerApplyButtons =
+        document.querySelectorAll(".career-apply");
+
+
+    // OPEN CAREER POPUP
+
+    careerApplyButtons.forEach(function (button) {
+
+        button.addEventListener("click", function (event) {
+
+            event.preventDefault();
+
+            // Find the job title from the clicked card
+            const jobCard =
+                this.closest(".job-card");
+
+            const jobTitle =
+                jobCard.querySelector(".job-info h4").textContent.trim();
+
+
+            careerPopupTitle.textContent =
+                "Apply for " + jobTitle;
+
+
+            careerOverlay.classList.add("active");
+
+            document.body.style.overflow = "hidden";
+
+        });
+
+    });
+
+
+    // CLOSE POPUP
+
+    function closeCareerPopup() {
+
+        careerOverlay.classList.remove("active");
+
+        document.body.style.overflow = "";
+
+    }
+
+
+    careerClose.addEventListener(
+        "click",
+        closeCareerPopup
+    );
+
+
+    careerDone.addEventListener(
+        "click",
+        closeCareerPopup
+    );
+
+
+    // CLICK OUTSIDE
+
+    careerOverlay.addEventListener(
+        "click",
+        function (event) {
+
+            if (event.target === careerOverlay) {
+
+                closeCareerPopup();
+
+            }
+
+        }
+    );
+
+
+    // ESCAPE KEY
+
+    document.addEventListener(
+        "keydown",
+        function (event) {
+
+            if (
+                event.key === "Escape" &&
+                careerOverlay.classList.contains("active")
+            ) {
+
+                closeCareerPopup();
+
+            }
+
+        }
+    );
